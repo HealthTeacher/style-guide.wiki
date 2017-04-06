@@ -2,8 +2,8 @@
 - Do not nest directories outside of the `components` directory.
 - Within the `components` directory...
   - Do not nest more than 3 levels.
-  - Use a generic `shared` directory to group shared components.
   - Use a generic `images` directory to group image assets.
+  - Use a generic `shared` directory to group shared components.
   - Do not nest `shared` directories.
 - File/directory names should follow one of the two following patterns.
   - `MyClassName`: Pascal case for constructors.
