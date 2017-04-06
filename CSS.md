@@ -1,4 +1,3 @@
-# CSS
 Much of this was inspired by [idiomatic-css](https://github.com/necolas/idiomatic-css). Please add to this guide if you find any particular patterns or styles that we've adopted internally. Submit a pull request to ask for feedback (if you're an employee).
 
 ## Table of Contents
