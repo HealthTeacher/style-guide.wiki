@@ -34,9 +34,9 @@ Follow these [guidelines](http://chris.beams.io/posts/git-commit/#seven-rules):
 - How many should be requested to review?
   > Only request the targeted number of reviewers.
 - What should influence choosing a reviewer?
- > 1. GitHub's proposed reviewers.
- > 2. Seniority/experience in context.
- > 3. Squad.
+  > 1. GitHub's proposed reviewers.
+  > 2. Seniority/experience in context.
+  > 3. Squad.
 - How fast should reviewers respond to PR review request notifications?
   > Respond within 3 hours.
 - PR titles and bodies should adhere to the same guidelines outlined above for commits.
