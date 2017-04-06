@@ -29,6 +29,9 @@ src
 │   └── Categories.js
 ├── components
 │   ├── Champ
+│   │   ├── images
+│   │   │   ├── bg-champ.jpg
+│   │   │   └── icon-champ.png
 │   │   ├── index.css
 │   │   ├── index.js
 │   │   └── index.tpl
@@ -41,6 +44,8 @@ src
 │       │   ├── index.js
 │       │   └── index.tpl
 │       ├── TimerBar
+│       ├── shared
+│       │   └── SharedForDanceParyLoadingAndTimer
 │       ├── index.css
 │       ├── index.js
 │       └── index.tpl
