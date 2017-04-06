@@ -3,7 +3,7 @@
 - Within the `components` directory...
   - Do not nest more than 3 levels.
   - Use a generic `shared` directory to group shared components.
-  - Use a generic `images` directory to group shared image assets.
+  - Use a generic `images` directory to group image assets.
   - Do not nest `shared` directories.
 - File/directory names should follow one of the two following patterns.
   - `MyClassName`: Pascal case for constructors.
@@ -19,7 +19,7 @@
 - `fonts`: Global font assets.
 - `images`: All shared image assets.
 - `models`: `Backbone.Model` extensions.
-- `screens`: Route handlers (i.e. fetches data, selects top-level component for rendering).
+- `screens`: Route handlers (i.e. fetch data, select top-level component to render).
 
 # Example
 ```
