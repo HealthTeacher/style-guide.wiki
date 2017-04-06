@@ -17,7 +17,7 @@
 - `collections`: `Backbone.Collection` extensions.
 - `components`: UI components (e.g. `Marionette.View` extensions, React components).
 - `fonts`: Global font assets.
-- `images`: All shared image assets.
+- `images`: Shared image assets.
 - `models`: `Backbone.Model` extensions.
 - `screens`: Route handlers (i.e. fetch data, select top-level component to render).
 
