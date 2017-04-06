@@ -50,9 +50,9 @@ src
 │       ├── index.js
 │       └── index.tpl
 ├── fonts
-│   └── global-font-used-everywhere.woff2
+│   └── global-font.woff2
 ├── images
-│   └── global-image-used-everwhere.png
+│   └── image-used-in-more-than-one-component.png
 ├── index.js
 ├── models
 │   ├── Category.js
