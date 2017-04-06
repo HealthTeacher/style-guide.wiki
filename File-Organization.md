@@ -8,7 +8,7 @@
 - File/directory names should follow one of the two following patterns.
   - `MyClassName`: Pascal case for constructors.
   - `myUtilityName`: Camel case for utilities and assets.
-- If a constructor requires multiple file types, each file should be named `index`:
+- If a constructor requires multiple file types, each file should be named `index`.
   - `MyClassName/index.css`
   - `MyClassName/index.js`
   - `MyClassName/index.tpl`
