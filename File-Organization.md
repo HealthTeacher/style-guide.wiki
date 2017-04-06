@@ -7,7 +7,7 @@
   - Do not nest `shared` directories.
 - File/directory names should follow one of the two following patterns.
   - `MyClassName`: Pascal case for constructors.
-  - `myUtilityName`: Snake case for utilities and assets.
+  - `myUtilityName`: Camel case for utilities and assets.
 - If a constructor requires multiple file types, each file should be named `index`:
   - `MyClassName/index.css`
   - `MyClassName/index.js`
