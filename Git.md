@@ -26,6 +26,19 @@ Follow these [guidelines](http://chris.beams.io/posts/git-commit/#seven-rules):
 - Use the body to explain what and why vs. how
 
 ## Pull Requests
+- Prerequisites for requesting review:
+  > - Passing CI build.
+  > - Attached Trello card.
+- How many approvals are required to merge?
+  > Aim for two approvals, free to move forward with one if under a tight schedule.
+- How many should be requested to review?
+  > Only request the targeted number of reviewers.
+- What should influence choosing a reviewer?
+ > 1. GitHub's proposed reviewers.
+ > 2. Seniority/experience in context.
+ > 3. Squad.
+- How fast should reviewers respond to PR review request notifications?
+  > Respond within 3 hours.
 - PR titles and bodies should adhere to the same guidelines outlined above for commits.
 - The PR submitter is responsible for handling any reviewer requested changes. This only changes
   in the following scenarios:
