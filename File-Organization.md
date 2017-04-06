@@ -15,7 +15,7 @@
 
 # Generic Directories
 - `collections`: `Backbone.Collection` extensions.
-- `components`: Non-routable UI components (e.g. any `Marionette.View` extension, pure React components).
+- `components`: UI components (e.g. `Marionette.View` extensions, React components).
 - `fonts`: Global font assets.
 - `images`: All shared image assets.
 - `models`: `Backbone.Model` extensions.
