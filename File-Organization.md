@@ -5,9 +5,10 @@
   - Use a generic `images` directory to group image assets.
   - Use a generic `shared` directory to group shared components.
   - Do _not_ nest `shared` directories within other `shared` directories.
-- File/directory names should follow one of the two following patterns.
+- File/directory names should follow one of the following patterns.
   - `MyClassName`: Pascal case for constructors.
-  - `myUtilityName`: Camel case for utilities, assets, and side-effects.
+  - `myUtilityName`: Camel case for utilities and side-effects.
+  - `my-asset-name`: Camel case for assets.
 - If a constructor requires multiple file types, each file should be named `index`.
   - `MyClassName/index.css`
   - `MyClassName/index.js`
@@ -16,6 +17,7 @@
 # Generic Directories
 - `collections`: `Backbone.Collection` extensions.
 - `components`: UI components (e.g. `Marionette.View` extensions, React components).
+- `components/**/shared`: Groups of shared children components.
 - `fonts`: Global font assets.
 - `images`: Shared image assets.
 - `models`: `Backbone.Model` extensions.
