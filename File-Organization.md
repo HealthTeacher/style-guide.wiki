@@ -22,7 +22,7 @@
 - `fonts`: Global font assets.
 - `images`: Shared image assets.
 - `models`: `Backbone.Model` extensions.
-- `screens`: Route handlers (i.e. fetch data, select top-level component to render).
+- `screens`: Page handlers (i.e. fetch data, select top-level component to render).
 
 # Example
 ```
