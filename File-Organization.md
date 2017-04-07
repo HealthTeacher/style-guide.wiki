@@ -15,6 +15,7 @@
   - `MyClassName/index.tpl`
 
 # Generic Directories
+All files should be placed in a generic directory. The only exceptions are the app's entry point (i.e. the top-level `index.js`) and nested components.
 - `collections`: `Backbone.Collection` extensions.
 - `components`: UI components (e.g. `Marionette.View` extensions, React components).
 - `components/**/shared`: Groups of shared children components.
