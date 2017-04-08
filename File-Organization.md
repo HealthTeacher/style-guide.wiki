@@ -23,6 +23,7 @@
 - `images`: Shared image assets.
 - `models`: `Backbone.Model` extensions.
 - `screens`: Page handlers (i.e. fetch data, select top-level component to render).
+- `utils`: Utilities, initializers.
 
 # Example
 ```
