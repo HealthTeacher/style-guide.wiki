@@ -22,6 +22,7 @@
 - *[Additional Info](http://chris.beams.io/posts/git-commit/#seven-rules).*
 
 ## Pull Requests
+- PR titles and bodies should adhere to the same guidelines [outlined above for commits](#commits).
 - Prerequisites for requesting review:
   > - Passing CI build.
   > - Attached Trello card.
@@ -35,10 +36,9 @@
   > 3. Squad.
 - How fast should reviewers respond to PR review request notifications?
   > Respond within 3 hours.
-- PR titles and bodies should adhere to the same guidelines outlined above for commits.
-- The PR submitter is responsible for handling any reviewer requested changes. This only changes
+- Do *NOT* make changes to a PR for which you do not possess responsibility.
+- The PR submitter is responsible for handling any reviewer-requested changes. This only changes
   in the following scenarios:
   - The submitter requests assistance from a coworker and passes responsibility.
   - A coworker is free and desires to handle the changes, in which case they should notify the
     submitter via Slack or PR comments.
-- Do *NOT* make changes to a PR for which you do not possess responsibility.
