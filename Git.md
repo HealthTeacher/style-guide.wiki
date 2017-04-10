@@ -1,29 +1,25 @@
 ## Flow
 - Create a topic branch off of `origin/master`.
-- `rebase` against `origin/master` frequently.
-- Squash your commits into logical groups (more on that [here](https://davidwalsh.name/squash-commits-git)).
+- `rebase` against `origin/master` frequently to stay up to date.
 - Push your topic branch to `origin`.
-- Submit a pull request to `master` or `staging`. Apply the appropriate label(s).
-- Receive approval from at least one reviewer.
-- Merge your branch via GitHub and delete your topic branch.
-- Immediately deploy the appropriate environment.
+- Submit a pull request to `staging`.
+- Follow [PR guidelines](#pull-requests).
+- [Squash & merge your branch via GitHub](https://help.github.com/articles/about-pull-request-merges/#squash-and-merge-your-pull-request-commits) and delete your topic branch.
+- Immediately deploy to the staging.
 
 ## Branches
-- All branch names should be prefixed with "feature/", "bug/", "chore/", "hot-fix/", or "spike/",
+- All branch names should be prefixed with `feature/`, `bug/`, `chore/`, `hot-fix/`, or `spike/`,
   followed by a concise description.
-- `rebase` regularly up until you publish your branch. Do *NOT* `rebase` after publishing your
-  branch, as this will rewrite public history and can cause pain for the rest of the team.
 
 ## Commits
-Follow these [guidelines](http://chris.beams.io/posts/git-commit/#seven-rules):
-
-- Separate subject from body with a blank line (when more than just subject is necessary)
-- Limit the subject line to 50 characters
-- Capitalize the subject line
-- Do not end the subject line with a period
-- Use the imperative mood in the subject line
-- Wrap the body at 72 characters
-- Use the body to explain what and why vs. how
+- Limit the subject line to 50 characters.
+- Capitalize the subject line.
+- Do not end the subject line with a period.
+- Use the imperative mood in the subject line.
+- When necessary, use the body to explain what and why vs. how.
+- Separate subject from body with a blank line.
+- Wrap the body at 72 characters.
+- *[Additional Info](http://chris.beams.io/posts/git-commit/#seven-rules).*
 
 ## Pull Requests
 - Prerequisites for requesting review:
