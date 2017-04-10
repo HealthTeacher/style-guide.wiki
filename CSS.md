@@ -33,8 +33,6 @@ Much of this was inspired by [idiomatic-css](https://github.com/necolas/idiomati
   font-size: 0.25rem;
   ```
 
-- Do _not_ use the [Bourbon position add-on](http://bourbon.io/docs/#position), use the CSS attributes instead (i.e. – `position`, `top`, `right`, `bottom` , `left`).
-
 ## Strings
 - Use single quoted strings.
   ```scss
@@ -51,7 +49,6 @@ Much of this was inspired by [idiomatic-css](https://github.com/necolas/idiomati
 
 ## Organization
 - Within a selector, declarations should be in the following order:
-  1. `@extend`'s
   2. Single line `@import`'s
   3. CSS attributes
   4. Multi line `@imports`'s
@@ -60,7 +57,6 @@ Much of this was inspired by [idiomatic-css](https://github.com/necolas/idiomati
   // bad
   .Component {
     @include transition(background 0.3s linear);
-    @extend $placeholder;
 
     @include media($medium-up) {
       @include span-columns(6);
@@ -71,7 +67,6 @@ Much of this was inspired by [idiomatic-css](https://github.com/necolas/idiomati
 
   // good
   .Component {
-    @extend %placeholder;
     @include transition(background 0.3s linear);
     font-size: 1.5rem;
 
@@ -100,6 +95,6 @@ Much of this was inspired by [idiomatic-css](https://github.com/necolas/idiomati
   ```
 
 ## Animation
-- Always test your animations on varied devices early and often, even during prototyping. This will help avoid shipping animations that destroy frame rates.
+- Always test your animations on varied devices early and often. Testing during prototyping will help avoid shipping animations that hurt performance and drop frames.
 - Avoid using JavaScript for simple hover interactions. Rely solely on CSS when possible.
 - Use the [Velocity.js](http://julian.com/research/velocity/) for complex animations.
