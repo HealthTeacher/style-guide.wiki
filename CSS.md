@@ -14,6 +14,7 @@ Much of this was inspired by [idiomatic-css](https://github.com/necolas/idiomati
 - Do *NOT* apply styles to `js-` or `qa-` prefixed classes.
 
 ## Syntax
+- Use single quoted strings.
 - Never target an element by it's `id`, always use `class` names.
 - Only use single-line selectors for selectors with a single attribute.
   ```scss
@@ -33,48 +34,23 @@ Much of this was inspired by [idiomatic-css](https://github.com/necolas/idiomati
   font-size: 0.25rem;
   ```
 
-## Strings
-- Use single quoted strings.
-  ```scss
-  // bad
-  .foo {
-    background-image: url("bar.jpg");
-  }
-
-  // good
-  .foo {
-    background-image: url('bar.jpg');
-  }
-  ```
-
 ## Organization
-- Within a selector, declarations should be in the following order:
-  2. Single line `@import`'s
-  3. CSS attributes
-  4. Multi line `@imports`'s
-
+- Alphabetize all CSS attributes.
+- Within a selector, place `includes` before CSS attributes.
   ```scss
   // bad
   .Component {
-    @include transition(background 0.3s linear);
-
-    @include media($medium-up) {
-      @include span-columns(6);
-    }
-
     font-size: 1.5rem;
+    @include transition(background 0.3s linear);
   }
 
   // good
   .Component {
     @include transition(background 0.3s linear);
     font-size: 1.5rem;
-
-    @include media($medium-up) {
-      @include span-columns(6);
-    }
   }
   ```
+
 - Only use nested selectors for browser states (e.g. – `hover`, `focus`, etc), not for children or chains.
   ```scss
   // bad
