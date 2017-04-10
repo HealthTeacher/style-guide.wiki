@@ -9,8 +9,8 @@ Much of this was inspired by [idiomatic-css](https://github.com/necolas/idiomati
 
 ## Naming
 - Adhere to the [SuitCSS naming conventions](https://github.com/suitcss/suit/blob/master/doc/naming-conventions.md).
-- Use the `js-` prefix for any `class` or `id` used as a JavaScript hook.
-- Use the `qa-` prefix for `class` or `id` used as a testing hook.
+- JavaScript hooks should follow the `js-myJsHook` pattern.
+- Testing hooks should follow the `qa-myTestHook` pattern.
 - Do *NOT* apply styles to `js-` or `qa-` prefixed classes.
 
 ## Syntax
