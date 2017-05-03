@@ -9,14 +9,14 @@ Much of this was inspired by [idiomatic-html](https://github.com/necolas/idiomat
 1. [Practical example](#example)
 
 
-## 1. General principles
+## General principles
 - All code in any code-base should look like a single person typed it, no
   matter how many people contributed.
 - Strictly enforce the agreed upon style.
 - If in doubt when deciding upon a style, use existing, common patterns.
 
 
-## 2. Whitespace
+## Whitespace
 Only one style should exist across the entire source of your code-base. Always
 be consistent in your use of whitespace. Use whitespace to improve
 readability.
@@ -29,7 +29,7 @@ readability.
 whitespace, eliminate unintended blank line whitespace, and avoid polluting commits.*
 
 
-## 3. Format
+## Format
 - Keep line-length to 100 columns or fewer.
 - Always use lowercase tag and attribute names.
 - Write one discrete element per line.
@@ -71,7 +71,7 @@ Example:
 ```
 
 
-## 4. Attribute order
+## Attribute order
 HTML attributes should be listed alphabetically.
 
 Example:
@@ -88,7 +88,7 @@ Example:
 ````
 
 
-## 5. Naming
+## Naming
 Naming is hard, but very important. It's a crucial part of the process of
 developing a maintainable code base, and ensuring that you have a relatively
 scalable interface between your HTML and CSS/JS.
@@ -130,7 +130,7 @@ Example with better names:
 ```
 
 
-## 6. Practical example
+## Practical example
 An example of various conventions.
 
 ```html
@@ -152,7 +152,7 @@ An example of various conventions.
       <ul>
         <li>
           <a href="[url]">[text]</a>
-          <img src="[url]" alt="[text]">
+          <img alt="[text]" src="[url]">
         </li>
         <li>
           <a href="[url]">[text]</a>
