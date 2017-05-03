@@ -1,4 +1,4 @@
-Much of this was inspired by [idiomatic-html](https://github.com/necolas/idiomatic-html). Please add to this guide if you find any particular patterns or styles that we've adopted internally. Submit a pull request to ask for feedback (if you're an employee).
+Much of this was inspired by [idiomatic-html](https://github.com/necolas/idiomatic-html). Please add to this guide if you find any particular patterns or styles that we've adopted internally.
 
 ## Table of Contents
 1. [General principles](#general-principles)
