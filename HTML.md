@@ -72,17 +72,19 @@ Example:
 
 
 ## 4. Attribute order
-HTML attributes should be listed in an order that reflects the fact that class names are the primary
-interface through which CSS selects elements.
-
-1. `class`
-2. `id`
-3. `data-*`
-4. Everything else
+HTML attributes should be listed alphabetically.
 
 Example:
 ````html
-<a class="[value]" id="[value]" data-name="[value]" href="[url]">[text]</a>
+<a
+  alt="[value]"
+  class="[value]"
+  data-name="[value]"
+  id="[value]"
+  href="[url]"
+>
+  [text]
+</a>
 ````
 
 
