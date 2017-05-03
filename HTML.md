@@ -39,8 +39,6 @@ whitespace, eliminate unintended blank line whitespace, and avoid polluting comm
 - Always use double quotes to quote attribute values.
 - Omit the `type` attributes from `link` stylesheet, `style` and `script`
   elements.
-- Always include closing tags.
-- Don't include a trailing slash in self-closing elements.
 
 Example:
 
