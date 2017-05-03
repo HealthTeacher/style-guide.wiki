@@ -62,10 +62,12 @@ improve readability and produce more useful diffs.
 Example:
 
 ```html
-<a class="[value]"
+<a
+  class="[value]"
   data-action="[value]"
   data-id="[value]"
-  href="[url]">
+  href="[url]"
+>
   <span>[text]</span>
 </a>
 ```
