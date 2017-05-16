@@ -10,7 +10,7 @@
   - `MyClassName`: Pascal case for constructors and components.
   - `myUtilityName`: Camel case for utilities and side-effects.
   - `my-asset-name`: Kebab case for assets.
-- If a constructor requires multiple file types, each file should be named `index`.
+- If a component requires multiple file types, each file should be named `index`.
   - `MyClassName/index.css`
   - `MyClassName/index.js`
   - `MyClassName/index.tpl`
