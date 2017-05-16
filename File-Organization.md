@@ -7,7 +7,7 @@
   - Use a generic `shared` directory to group shared components.
   - Do _not_ nest `shared` directories within other `shared` directories.
 - File/directory names should follow one of the following patterns.
-  - `MyClassName`: Pascal case for constructors.
+  - `MyClassName`: Pascal case for constructors and components.
   - `myUtilityName`: Camel case for utilities and side-effects.
   - `my-asset-name`: Kebab case for assets.
 - If a constructor requires multiple file types, each file should be named `index`.
