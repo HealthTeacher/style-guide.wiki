@@ -61,8 +61,10 @@ src
 ├── models
 │   ├── Category.js
 │   └── Champ.js
-└── screens
-    ├── categories.js
-    ├── category.js
-    └── settings.js
+├── screens
+│   ├── Categories.js
+│   ├── Category.js
+│   └── Settings.js
+└── utils
+    └── logOut.js
 ```
