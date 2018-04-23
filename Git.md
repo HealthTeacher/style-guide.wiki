@@ -1,11 +1,13 @@
 ## Flow
-- Create a topic branch off of `origin/master`.
-- `rebase` against `origin/master` frequently to stay up to date.
+- Create a topic branch off of `origin/staging`*.
+- `rebase` against `origin/staging`* frequently to stay up to date.
 - Push your topic branch to `origin`.
 - Submit a pull request to `staging`.
 - Follow [PR guidelines](#pull-requests).
 - [Squash & merge your branch via GitHub](https://help.github.com/articles/about-pull-request-merges/#squash-and-merge-your-pull-request-commits) and delete your topic branch.
 - Immediately deploy to the staging.
+
+**All hot fixes should branch off of master.*
 
 ## Branches
 - All branch names should be prefixed with `feature/`, `bug/`, `chore/`, `hot-fix/`, or `spike/`,
@@ -25,7 +27,6 @@
 - PR titles and bodies should adhere to the same guidelines [outlined above for commits](#commits).
 - Prerequisites for requesting review:
   > - Passing CI build.
-  > - Attached Trello card.
 - How many approvals are required to merge?
   > Aim for two approvals, free to move forward with one if under a tight schedule.
 - How many should be requested to review?
@@ -33,9 +34,8 @@
 - What should influence choosing a reviewer?
   > 1. GitHub's proposed reviewers.
   > 2. Seniority/experience in context.
-  > 3. Squad.
 - How fast should reviewers respond to PR review request notifications?
-  > Respond within 3 hours.
+  > Aim to respond within 1 hour.
 - Do *NOT* make changes to a PR for which you do not possess responsibility.
 - The PR submitter is responsible for handling any reviewer-requested changes. This only changes
   in the following scenarios:
