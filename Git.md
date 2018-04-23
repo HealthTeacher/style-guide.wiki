@@ -12,6 +12,8 @@
 ## Branches
 - All branch names should be prefixed with `feature/`, `bug/`, `chore/`, `hot-fix/`, or `spike/`,
   followed by a concise description.
+- Utilize [ticket ID's provided by Clubhouse](https://help.clubhouse.io/hc/en-us/articles/207540323-Using-The-Clubhouse-GitHub-Integration-with-Branches-and-Pull-Requests-) to associate your feature branch to
+  the related ticket (e.g. `bug/ch1234/repair-heading-size`).
 
 ## Commits
 - Limit the subject line to 50 characters.
