@@ -26,8 +26,20 @@ Much of this was inspired by [idiomatic-js](https://github.com/necolas/idiomatic
 - Use class fields for functions in React classes when you need the correct context of `this`
 ```js
 class MyComponent extends React.Component {
+  static propTypes = {
+    ...
+  };
+  
+  static defaultProps = {
+    ...
+  };
+  
   functionName = () => {
     ...
+  };
+
+  render() {
+    ...
   }
-};
+}
 ```
