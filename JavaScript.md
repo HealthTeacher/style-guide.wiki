@@ -23,7 +23,6 @@ Much of this was inspired by [idiomatic-js](https://github.com/necolas/idiomatic
 
 ## React
 - Use `static propTypes` and `static defaultProps` at the top of React classes. (This does not work in the teacher app currently)
-- Use class fields for functions in React classes when you need the correct context of `this`
 ```js
 class MyComponent extends React.Component {
   static propTypes = {
@@ -31,10 +30,6 @@ class MyComponent extends React.Component {
   };
   
   static defaultProps = {
-    ...
-  };
-  
-  functionName = () => {
     ...
   };
 
